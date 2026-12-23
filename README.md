@@ -1,7 +1,9 @@
-# Where is everyone?
+# Where is Davos?
 
-A spoiler-safe reader's map for *A Song of Ice and Fire*. Pick a book, type the page you're on, and every
+A reader's map for *A Song of Ice and Fire*. Pick a book, type the page you're on, and every
 point-of-view narrator appears on a map of Westeros and Essos where their latest chapter ended.
+
+**Live site:** https://whereisdavos.vercel.app
 
 > **Spoiler warning:** `lib/data/*.ts` lists every chapter of every book with locations. Don't open those files.
 > The app itself only uses chapters up to your page.
